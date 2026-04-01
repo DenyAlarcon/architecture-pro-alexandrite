@@ -1,0 +1,5 @@
+**/.DS_Store
+services/service-a/bin/
+services/service-a/obj/
+services/service-b/bin/
+services/service-b/obj/
